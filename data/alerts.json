@@ -1,23 +1,23 @@
 {
-  "checked": "2026-12-14",
+  "checked": "2026-12-21",
   "alerts": [
     {
       "hotspot": "punjab-haryana",
       "name": "Punjab and Haryana",
       "product": "SME2",
-      "last": "2026-12-10"
+      "last": "2026-12-18"
     },
     {
       "hotspot": "mekong-delta",
       "name": "Mekong Delta",
       "product": "SME2",
-      "last": "2026-12-09"
+      "last": "2026-12-16"
     },
     {
       "hotspot": "south-africa-maize",
       "name": "South African maize belt",
       "product": "SME2",
-      "last": "2026-12-12"
+      "last": "2026-12-16"
     }
   ]
 }

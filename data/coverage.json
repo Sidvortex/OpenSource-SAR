@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14",
+  "checked": "2026-12-21",
   "maturity": "PROVISIONAL",
   "hotspots": {
     "venezuela-coast": {
@@ -343,12 +343,12 @@
         },
         "SME2": {
           "stacks": 14,
-          "items": 188,
-          "best_stack": "T135 F73 DESCENDING",
-          "best_items": 14,
+          "items": 195,
+          "best_stack": "T55 F17 ASCENDING",
+          "best_items": 15,
           "first": "2026-06-18",
-          "last": "2026-12-10",
-          "size_gb": 23.8
+          "last": "2026-12-18",
+          "size_gb": 24.8
         }
       },
       "errors": []
@@ -370,12 +370,12 @@
         },
         "SME2": {
           "stacks": 8,
-          "items": 110,
-          "best_stack": "T148 F83 DESCENDING",
-          "best_items": 14,
+          "items": 114,
+          "best_stack": "T47 F83 DESCENDING",
+          "best_items": 15,
           "first": "2026-06-17",
-          "last": "2026-12-09",
-          "size_gb": 8.6
+          "last": "2026-12-16",
+          "size_gb": 8.9
         }
       },
       "errors": []
@@ -397,12 +397,12 @@
         },
         "SME2": {
           "stacks": 17,
-          "items": 232,
-          "best_stack": "T143 F163 ASCENDING",
-          "best_items": 14,
+          "items": 235,
+          "best_stack": "T71 F163 ASCENDING",
+          "best_items": 15,
           "first": "2026-06-19",
-          "last": "2026-12-12",
-          "size_gb": 28.4
+          "last": "2026-12-16",
+          "size_gb": 28.8
         }
       },
       "errors": []
